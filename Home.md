@@ -13,3 +13,4 @@ p File.archive?(file)
 p File.compressed?(file)
 p File.encrypted?(file)
 p File.hidden?(file)
+```
